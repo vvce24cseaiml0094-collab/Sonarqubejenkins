@@ -38,8 +38,5 @@ public class Calculator {
         int result = a + b;
         return result;
     }
-    public int calculateAgainTwo(int a, int b) {
-        int result = a + b;
-        return result;
-    }
+   
 }
