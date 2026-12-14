@@ -1,4 +1,4 @@
-// Testing GitHub webhook integration
+
 package com.calculator;
 
 public class Calculator {
@@ -20,5 +20,11 @@ public class Calculator {
             throw new ArithmeticException("Cannot divide by zero");
         }
         return (double) a / b;
+    }
+
+    // Intentional bug for SonarQube demonstration
+    public int getLength() {
+        String value = null;
+        return value.length();
     }
 }
