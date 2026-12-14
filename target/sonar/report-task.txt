@@ -1,0 +1,6 @@
+projectKey=SonarQube-Maven
+serverUrl=http://localhost:9002
+serverVersion=26.12.0.136340
+dashboardUrl=http://localhost:9002/dashboard?id=SonarQube-Maven
+ceTaskId=e00e3e21-f6cf-48a1-baa6-389930e8773d
+ceTaskUrl=http://localhost:9002/api/ce/task?id=e00e3e21-f6cf-48a1-baa6-389930e8773d
