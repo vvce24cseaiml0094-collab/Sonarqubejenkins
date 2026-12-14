@@ -4,7 +4,8 @@ package com.calculator;
 public class Calculator {
 
     public int add(int a, int b) {
-        return a + b;
+        int result = a + b;
+        return result;
     }
 
     public int subtract(int a, int b) {
@@ -22,9 +23,19 @@ public class Calculator {
         return (double) a / b;
     }
 
-    // Intentional bug for SonarQube demonstration
-    public int getLength() {
-        String value = null;
-        return value.length();
+    // Duplicate code for SonarQube demonstration
+    public int calculateAgain(int a, int b) {
+        int result = a + b;
+        return result;
+    }
+
+    public int calculateOnceMore(int a, int b) {
+        int result = a + b;
+        return result;
+    }
+
+    public int calculateAgainTwo(int a, int b) {
+        int result = a + b;
+        return result;
     }
 }
