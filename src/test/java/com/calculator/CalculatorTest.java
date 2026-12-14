@@ -10,7 +10,7 @@ public class CalculatorTest {
 
     @Test
     public void testAddition() {
-        assertEquals(15, calculator.add(5, 5));
+        assertEquals(10, calculator.add(5, 5));
     }
 
     @Test
